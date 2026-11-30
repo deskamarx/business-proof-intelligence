@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Large/binaries
+models/
+tools/
+dist_installer/
+*.zip
+*.exe
+*.msi
+
+# Runtime data
+storage/
+database/
+exports/
+backups/
+logs/
+storage/_smoke/
+
+# Misc
+.DS_Store
+Thumbs.db
