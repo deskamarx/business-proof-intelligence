@@ -1,5 +1,5 @@
 #define MyAppName "Business Proof Intelligence"
-#define MyAppVersion "1.0.0"
+#define MyAppVersion "1.0.1"
 #define MyAppPublisher "BPI"
 #define MyAppURL "http://127.0.0.1:8730"
 #define MyAppExeName "start_bpi.bat"
